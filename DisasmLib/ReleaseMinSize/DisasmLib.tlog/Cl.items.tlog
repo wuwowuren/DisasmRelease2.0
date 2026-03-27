@@ -1,0 +1,16 @@
+e:\Engineering\DisasmRelease\DisasmRelease\src\DisasmLib.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\DisasmLib.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\DecoderFast.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\DecoderFast.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\InstructionDefs.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\InstructionDefs.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\InstCache.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\InstCache.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\DisasmEngine.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\DisasmEngine.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\Formatter.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\Formatter.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\FormatterUtils.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\FormatterUtils.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\FormatterSingleByte.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\FormatterSingleByte.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\FormatterTwoByte.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\FormatterTwoByte.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\FormatterThreeByte.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\FormatterThreeByte.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\FormatterOperand.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\FormatterOperand.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\SymbolCache.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\SymbolCache.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\SymbolParser.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\SymbolParser.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\StringRef.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\StringRef.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\XRef.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\XRef.obj
+e:\Engineering\DisasmRelease\DisasmRelease\src\PrecomputedLookup.c;e:\Engineering\DisasmRelease\DisasmRelease\DisasmLib\ReleaseMinSize\PrecomputedLookup.obj

@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hpp;hxx;hm;inl;inc;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Driver Files">
+      <UniqueIdentifier>{8E41214B-6785-4CFE-B992-037D68949A14}</UniqueIdentifier>
+      <Extensions>inf;inv;inx;mof;mc;</Extensions>
+    </Filter>
+    <Filter Include="Disasm">
+      <UniqueIdentifier>{c6c3fb5b-1a96-4813-96f0-ea02e68ba725}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Disasm\Analysis">
+      <UniqueIdentifier>{a892ab61-d025-43a1-a63b-30a2178a4ed1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Disasm\Decoder">
+      <UniqueIdentifier>{a14f62e3-97c7-4f28-a331-d5dd873a2a62}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Disasm\Formatter">
+      <UniqueIdentifier>{ff0f6f09-c574-49cc-b10d-0e9565e07b31}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Disasm\Symbol">
+      <UniqueIdentifier>{a061cbf0-d580-4be3-9eb1-7e094a8d72c2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Disasm\tool">
+      <UniqueIdentifier>{240bf1cb-eaaf-4eab-ac4c-b9aef3b249e3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="ReadMe.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Inf Include="DisasmDriver.inf">
+      <Filter>Driver Files</Filter>
+    </Inf>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Device.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Driver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Public.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Queue.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Trace.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\Decoder.h">
+      <Filter>Disasm\Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\InstructionDefs.h">
+      <Filter>Disasm\Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\DisasmTypes.h">
+      <Filter>Disasm\Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\InstCache.h">
+      <Filter>Disasm\Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\DisasmEngine.h">
+      <Filter>Disasm\Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\Formatter.h">
+      <Filter>Disasm\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\FormatterUtils.h">
+      <Filter>Disasm\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\FormatterSingleByte.h">
+      <Filter>Disasm\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\FormatterTwoByte.h">
+      <Filter>Disasm\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\FormatterThreeByte.h">
+      <Filter>Disasm\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\FormatterOperand.h">
+      <Filter>Disasm\Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\SymbolCache.h">
+      <Filter>Disasm\Symbol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\SymbolParser.h">
+      <Filter>Disasm\Symbol</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\StringRef.h">
+      <Filter>Disasm\Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="..\include\XRef.h">
+      <Filter>Disasm\Analysis</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Device.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Driver.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Queue.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\DecoderNew.c">
+      <Filter>Disasm\Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\InstructionDefs.c">
+      <Filter>Disasm\Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\InstCache.c">
+      <Filter>Disasm\Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\DisasmEngine.c">
+      <Filter>Disasm\Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\DecoderFast.c">
+      <Filter>Disasm\Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\Formatter.c">
+      <Filter>Disasm\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\FormatterUtils.c">
+      <Filter>Disasm\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\FormatterSingleByte.c">
+      <Filter>Disasm\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\FormatterTwoByte.c">
+      <Filter>Disasm\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\FormatterThreeByte.c">
+      <Filter>Disasm\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\FormatterOperand.c">
+      <Filter>Disasm\Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\SymbolCache.c">
+      <Filter>Disasm\Symbol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\SymbolParser.c">
+      <Filter>Disasm\Symbol</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\StringRef.c">
+      <Filter>Disasm\Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="..\src\XRef.c">
+      <Filter>Disasm\Analysis</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

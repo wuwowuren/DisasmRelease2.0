@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "DisasmLib", "DisasmLib.vcxproj", "{00000300-0000-0000-0000-000000000000}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		KernelDebug|x64 = KernelDebug|x64
+		KernelRelease|x64 = KernelRelease|x64
+		Release|x64 = Release|x64
+		ReleaseMinSize|x64 = ReleaseMinSize|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{00000300-0000-0000-0000-000000000000}.Debug|x64.ActiveCfg = Debug|x64
+		{00000300-0000-0000-0000-000000000000}.Debug|x64.Build.0 = Debug|x64
+		{00000300-0000-0000-0000-000000000000}.KernelDebug|x64.ActiveCfg = KernelDebug|x64
+		{00000300-0000-0000-0000-000000000000}.KernelDebug|x64.Build.0 = KernelDebug|x64
+		{00000300-0000-0000-0000-000000000000}.KernelDebug|x64.Deploy.0 = KernelDebug|x64
+		{00000300-0000-0000-0000-000000000000}.KernelRelease|x64.ActiveCfg = KernelRelease|x64
+		{00000300-0000-0000-0000-000000000000}.KernelRelease|x64.Build.0 = KernelRelease|x64
+		{00000300-0000-0000-0000-000000000000}.KernelRelease|x64.Deploy.0 = KernelRelease|x64
+		{00000300-0000-0000-0000-000000000000}.Release|x64.ActiveCfg = Release|x64
+		{00000300-0000-0000-0000-000000000000}.Release|x64.Build.0 = Release|x64
+		{00000300-0000-0000-0000-000000000000}.ReleaseMinSize|x64.ActiveCfg = ReleaseMinSize|x64
+		{00000300-0000-0000-0000-000000000000}.ReleaseMinSize|x64.Build.0 = ReleaseMinSize|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {80F435EF-A3F3-405E-BC76-A1D686B60DAD}
+	EndGlobalSection
+EndGlobal

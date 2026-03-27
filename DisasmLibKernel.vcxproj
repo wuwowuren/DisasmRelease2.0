@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\DisasmLib.c" />
+    <ClCompile Include="src\DecoderFast.c" />
+    <ClCompile Include="src\InstructionDefs.c" />
+    <ClCompile Include="src\InstCache.c" />
+    <ClCompile Include="src\DisasmEngine.c" />
+    <ClCompile Include="src\Formatter.c" />
+    <ClCompile Include="src\FormatterUtils.c" />
+    <ClCompile Include="src\FormatterSingleByte.c" />
+    <ClCompile Include="src\FormatterTwoByte.c" />
+    <ClCompile Include="src\FormatterThreeByte.c" />
+    <ClCompile Include="src\FormatterOperand.c" />
+    <ClCompile Include="src\PrecomputedLookup.c" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Decoder.h" />
+    <ClInclude Include="include\InstructionDefs.h" />
+    <ClInclude Include="include\DisasmTypes.h" />
+    <ClInclude Include="include\InstCache.h" />
+    <ClInclude Include="include\PrecomputedLookup.h" />
+    <ClInclude Include="include\DisasmEngine.h" />
+    <ClInclude Include="include\Formatter.h" />
+    <ClInclude Include="include\FormatterUtils.h" />
+    <ClInclude Include="include\FormatterSingleByte.h" />
+    <ClInclude Include="include\FormatterTwoByte.h" />
+    <ClInclude Include="include\FormatterThreeByte.h" />
+    <ClInclude Include="include\FormatterOperand.h" />
+    <ClInclude Include="include\SymbolCache.h" />
+    <ClInclude Include="include\SymbolParser.h" />
+    <ClInclude Include="include\StringRef.h" />
+    <ClInclude Include="include\XRef.h" />
+    <ClInclude Include="include\DisasmLib.h" />
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{00000400-0000-0000-0000-000000000000}</ProjectGuid>
+    <RootNamespace>DisasmLibKernel</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
+    <DriverType>WDM</DriverType>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>StaticLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>WindowsKernelModeDriver10.0</PlatformToolset>
+    <DriverType>WDM</DriverType>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)lib\KernelDebug\</OutDir>
+    <IntDir>DisasmLibKernel\$(Configuration)\</IntDir>
+    <TargetName>DisasmLibKernel</TargetName>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)lib\KernelRelease\</OutDir>
+    <IntDir>DisasmLibKernel\$(Configuration)\</IntDir>
+    <TargetName>DisasmLibKernel</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>_DEBUG;DISASM_MODE_KERNEL;DISASM_STATIC_LIB;_NO_CRT_STDIO_INLINE;_KERNEL_MODE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>5286;4819;4603;4627;4986;4987;4201;4100;4127;</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)DisasmLibKernel.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <PreprocessorDefinitions>DISASM_MODE_KERNEL;DISASM_STATIC_LIB;_NO_CRT_STDIO_INLINE;_KERNEL_MODE;NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>5286;4819;4603;4627;4986;4987;4201;4100;4127;</DisableSpecificWarnings>
+    </ClCompile>
+    <Lib>
+      <OutputFile>$(OutDir)DisasmLibKernel.lib</OutputFile>
+    </Lib>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>
