@@ -1,0 +1,62 @@
+;
+; DisasmDriver.inf
+;
+
+[Version]
+Signature   = "$WINDOWS NT$"
+Class       = System ; TODO: specify appropriate Class
+ClassGuid   = {4d36e97d-e325-11ce-bfc1-08002be10318} ; TODO: specify appropriate ClassGuid
+Provider    = %ManufacturerName%
+CatalogFile = DisasmDriver.cat
+DriverVer   = ; TODO: set DriverVer in stampinf property pages
+PnpLockdown = 1
+
+[DestinationDirs]
+DefaultDestDir = 13
+
+[SourceDisksNames]
+1 = %DiskName%,,,""
+
+[SourceDisksFiles]
+DisasmDriver.sys  = 1,,
+
+;*****************************************
+; Install Section
+;*****************************************
+
+[Manufacturer]
+%ManufacturerName% = Standard,NT$ARCH$.10.0...16299 ; %13% support introduced in build 16299
+
+[Standard.NT$ARCH$.10.0...16299]
+%DisasmDriver.DeviceDesc% = DisasmDriver_Device, Root\DisasmDriver ; TODO: edit hw-id
+
+[DisasmDriver_Device.NT]
+CopyFiles = File_Copy
+
+[File_Copy]
+DisasmDriver.sys
+
+;-------------- Service installation
+[DisasmDriver_Device.NT.Services]
+AddService = DisasmDriver,%SPSVCINST_ASSOCSERVICE%, DisasmDriver_Service_Inst
+
+; -------------- DisasmDriver driver install sections
+[DisasmDriver_Service_Inst]
+DisplayName    = %DisasmDriver.SVCDESC%
+ServiceType    = 1               ; SERVICE_KERNEL_DRIVER
+StartType      = 3               ; SERVICE_DEMAND_START
+ErrorControl   = 1               ; SERVICE_ERROR_NORMAL
+ServiceBinary  = %13%\DisasmDriver.sys
+
+[DisasmDriver_Device.NT.Wdf]
+KmdfService = DisasmDriver, DisasmDriver_wdfsect
+
+[DisasmDriver_wdfsect]
+KmdfLibraryVersion = $KMDFVERSION$
+
+[Strings]
+SPSVCINST_ASSOCSERVICE = 0x00000002
+ManufacturerName = "<Your manufacturer name>" ;TODO: Replace with your manufacturer name
+DiskName = "DisasmDriver Installation Disk"
+DisasmDriver.DeviceDesc = "DisasmDriver Device"
+DisasmDriver.SVCDESC = "DisasmDriver Service"

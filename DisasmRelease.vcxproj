@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="DisasmRelease\disasm_text_section.c" />
+    <ClCompile Include="src\DecoderFast.c" />
+    <ClCompile Include="src\InstructionDefs.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\InstCache.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DisasmEngine.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Formatter.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterUtils.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterSingleByte.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterTwoByte.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterThreeByte.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterOperand.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SymbolCache.c">
+      <Filter>Symbol</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SymbolParser.c">
+      <Filter>Symbol</Filter>
+    </ClCompile>
+    <ClCompile Include="src\StringRef.c">
+      <Filter>Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\XRef.c">
+      <Filter>Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PrecomputedLookup.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\generate_precomputed_table.c">
+      <Filter>Tools</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Decoder.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\InstructionDefs.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\DisasmTypes.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\InstCache.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\PrecomputedLookup.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\DisasmEngine.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Formatter.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterUtils.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterSingleByte.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterTwoByte.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterThreeByte.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterOperand.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SymbolCache.h">
+      <Filter>Symbol</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SymbolParser.h">
+      <Filter>Symbol</Filter>
+    </ClInclude>
+    <ClInclude Include="include\StringRef.h">
+      <Filter>Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="include\XRef.h">
+      <Filter>Analysis</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Main">
+      <UniqueIdentifier>{main-uuid}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Decoder">
+      <UniqueIdentifier>{decoder-uuid}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Formatter">
+      <UniqueIdentifier>{formatter-uuid}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Symbol">
+      <UniqueIdentifier>{symbol-uuid}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis">
+      <UniqueIdentifier>{analysis-uuid}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{00000200-0000-0000-0000-000000000000}</ProjectGuid>
+    <RootNamespace>DisasmRelease</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <OutDir>$(SolutionDir)x64\$(Configuration)\</OutDir>
+    <IntDir>DisasmRelease\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <OutDir>$(SolutionDir)x64\$(Configuration)\</OutDir>
+    <IntDir>DisasmRelease\$(Configuration)\</IntDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>Disabled</Optimization>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <PreprocessorDefinitions>_DEBUG;DECODER_STANDALONE;_CRT_SECURE_NO_WARNINGS;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>5286;4819;</DisableSpecificWarnings>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <Optimization>MaxSpeed</Optimization>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <ConformanceMode>true</ConformanceMode>
+      <PreprocessorDefinitions>DECODER_STANDALONE;_CRT_SECURE_NO_WARNINGS;DISASM_PROFILE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>$(ProjectDir)include;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <DisableSpecificWarnings>5286;4819;</DisableSpecificWarnings>
+    </ClCompile>
+    <Link>
+      <SubSystem>Console</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+    </Link>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+</Project>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Main">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Decoder">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Formatter">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Symbol">
+      <UniqueIdentifier>{A7C9A2A2-9B54-4D5A-8B0E-7C5F3D2E1A0B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Analysis">
+      <UniqueIdentifier>{B8D0B3B3-AC65-5E6B-9C1F-8D6E4F3F2B1C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Tool">
+      <UniqueIdentifier>{46275e54-c4fd-4b82-9582-1983b0a5a27b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\InstructionDefs.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\InstCache.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DisasmEngine.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Formatter.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterUtils.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterSingleByte.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterTwoByte.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterThreeByte.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\FormatterOperand.c">
+      <Filter>Formatter</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SymbolCache.c">
+      <Filter>Symbol</Filter>
+    </ClCompile>
+    <ClCompile Include="src\SymbolParser.c">
+      <Filter>Symbol</Filter>
+    </ClCompile>
+    <ClCompile Include="src\StringRef.c">
+      <Filter>Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\XRef.c">
+      <Filter>Analysis</Filter>
+    </ClCompile>
+    <ClCompile Include="src\DecoderFast.c">
+      <Filter>Decoder</Filter>
+    </ClCompile>
+    <ClCompile Include="src\PrecomputedLookup.c">
+      <Filter>Tool</Filter>
+    </ClCompile>
+    <ClCompile Include="tools\generate_precomputed_table.c">
+      <Filter>Tool</Filter>
+    </ClCompile>
+    <ClCompile Include="DisasmRelease\disasm_text_section.c">
+      <Filter>Main</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\Decoder.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\InstructionDefs.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\DisasmTypes.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\InstCache.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\DisasmEngine.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+    <ClInclude Include="include\Formatter.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterUtils.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterSingleByte.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterTwoByte.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterThreeByte.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\FormatterOperand.h">
+      <Filter>Formatter</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SymbolCache.h">
+      <Filter>Symbol</Filter>
+    </ClInclude>
+    <ClInclude Include="include\SymbolParser.h">
+      <Filter>Symbol</Filter>
+    </ClInclude>
+    <ClInclude Include="include\StringRef.h">
+      <Filter>Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="include\XRef.h">
+      <Filter>Analysis</Filter>
+    </ClInclude>
+    <ClInclude Include="include\PrecomputedLookup.h">
+      <Filter>Decoder</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
